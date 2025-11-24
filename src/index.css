@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@font-face{
+  font-family:Intersb;
+  src:url("../src/assets/fonts/Intersb.ttf");
+}
+@font-face{
+  font-family:Quicksand;
+  src:url("../src/assets/fonts/Quicksand-Bold.ttf");
+}
+.font-Intersb {
+  font-family: 'Intersb';
+}
+.font-Quicksand{
+font-family:'Quicksand';
+}
+a.active hr{
+  display: block;
+}
